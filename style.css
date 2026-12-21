@@ -1,7 +1,7 @@
 :root{
   --ink:#2b2b2b; --body:#333333; --muted:#5a5a5a;
-  --white:#ffffff; --cream:#f7f2e7; --cream-btn:#f3ead8; --sage:#eff1e6;
-  --green:#2e5f43; --green-dark:#143d2b; --gold:#b98a2f; --gold-rule:#c9a44c;
+  --white:#ffffff; --cream:#f7f2e7; --cream-btn:#f3ead8; --sage:#eef0f4;
+  --green:#1b3260; --green-dark:#101f3c; --gold:#b98a2f; --gold-rule:#c9a44c;
   --hairline:#e8e0d0; --burgundy:#6b2230;
   --serif:"Playfair Display",Georgia,"Times New Roman",serif;
   --sans:"Open Sans","Helvetica Neue",Arial,sans-serif;
@@ -33,7 +33,7 @@ nav.main a:hover,nav.main a.active{color:var(--green)}
 }
 
 /* Hero: dark green gradient, left aligned */
-.hero{background:linear-gradient(100deg,var(--green-dark) 30%,#1d5138 75%,var(--green));color:#fff;padding:6.5rem 1.5rem 5.5rem}
+.hero{background:linear-gradient(100deg,var(--green-dark) 30%,#16294f 75%,var(--green));color:#fff;padding:6.5rem 1.5rem 5.5rem}
 .hero-inner{max-width:1320px;margin:0 auto}
 .hero .kicker{font-family:var(--serif);font-style:italic;color:#e3c98f;font-size:1.25rem;margin:0 0 .8rem}
 .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.6rem,6vw,4.4rem);margin:0 0 1rem;line-height:1.12;max-width:14ch}
@@ -66,7 +66,7 @@ p{margin:.75rem 0}
 
 /* Cards */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.8rem;margin:2.4rem 0 0}
-.card{background:var(--white);border:1px solid var(--hairline);border-radius:12px;padding:1.7rem 1.6rem;box-shadow:0 4px 18px rgba(40,50,40,.05)}
+.card{background:var(--white);border:1px solid var(--hairline);border-radius:12px;padding:1.7rem 1.6rem;box-shadow:0 4px 18px rgba(16,31,60,.06)}
 .card .cat{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 .5rem}
 .card h3{margin:0 0 .6rem;font-size:1.55rem}
 .card p{color:var(--muted)}
