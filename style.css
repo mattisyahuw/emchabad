@@ -155,3 +155,13 @@ img[src*="partner-37"]{object-fit:contain;max-height:none;background:#fff}
 .holiday .gallery img{width:84px;height:84px;flex:none;object-fit:cover;border-radius:10px}
 .holiday h3{flex:1}
 @media(max-width:640px){.holiday .photo,.holiday .gallery img{width:64px;height:64px}}
+
+/* About team photos and Rebbe portrait */
+.gallery.team{grid-template-columns:1fr 1fr}
+.gallery.team figure{margin:0}
+.gallery.team img{aspect-ratio:16/10}
+.gallery.team figcaption{text-align:center;color:var(--muted);margin-top:.5rem}
+.portrait{float:right;width:180px;margin:.4rem 0 1rem 1.4rem}
+.portrait img{width:100%;border-radius:12px;aspect-ratio:3/4;object-fit:cover}
+.portrait figcaption{text-align:center;color:var(--muted);font-size:.9rem;margin-top:.4rem}
+@media(max-width:640px){.gallery.team{grid-template-columns:1fr}.portrait{width:140px}}
