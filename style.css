@@ -147,3 +147,5 @@ footer.site .brand img{height:52px}
 .card{overflow:hidden}
 details .photo{max-height:360px}
 @media(max-width:640px){.photo{max-height:300px}.gallery{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+/* Highlights graphic shows in full, never cropped */
+img[src*="partner-37"]{object-fit:contain;max-height:none;background:#fff}
