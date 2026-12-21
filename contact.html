@@ -72,6 +72,24 @@
   </div>
   <div class="copyright">&copy; 2026 Chabad of Eastern Michigan</div>
 </footer>
-<script src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
+<div class="donate-modal" id="donateModal" role="dialog" aria-modal="true" aria-label="Donate">
+  <div class="donate-card">
+    <button class="donate-close" id="donateClose" aria-label="Close">&times;</button>
+    <iframe id="donateFrame" title="Donate to Chabad of Eastern Michigan" loading="lazy"></iframe>
+  </div>
+</div>
+<script>
+(function(){
+  var modal=document.getElementById('donateModal');
+  var frame=document.getElementById('donateFrame');
+  var src='https://www.zeffy.com/embed/donation-form/donate-331';
+  function open(e){e.preventDefault();if(!frame.src)frame.src=src;modal.classList.add('open');document.body.style.overflow='hidden';}
+  function close(){modal.classList.remove('open');document.body.style.overflow='';}
+  document.querySelectorAll('[zeffy-form-link]').forEach(function(el){el.addEventListener('click',open);});
+  document.getElementById('donateClose').addEventListener('click',close);
+  modal.addEventListener('click',function(e){if(e.target===modal)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
 </body>
 </html>
