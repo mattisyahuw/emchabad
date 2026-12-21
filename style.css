@@ -105,3 +105,13 @@ body.navy h2,body.navy h3{color:#e0b48c}
 body.navy details{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18)}
 body.navy summary{color:#e0b48c}
 body.navy a{color:#e6bd97}
+
+/* Zeffy donation popup: compact card */
+iframe[src*="zeffy.com"]{
+  width:min(92vw,460px) !important;
+  max-width:460px !important;
+  height:min(86vh,680px) !important;
+  max-height:86vh !important;
+  border-radius:16px !important;
+  box-shadow:0 24px 70px rgba(0,0,0,.35) !important;
+}
