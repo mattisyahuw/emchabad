@@ -135,3 +135,9 @@ body.navy a{color:#e6bd97}
 .brand img{height:56px;width:auto;display:block}
 footer.site .brand img{height:52px}
 @media(max-width:640px){.brand img{height:44px}}
+
+/* Social icons */
+.social a{display:flex;align-items:center;gap:.55rem}
+.social svg{width:20px;height:20px;fill:var(--green);flex:none}
+.social-btn{display:inline-flex;align-items:center;gap:.55rem}
+.social-btn svg{width:20px;height:20px;fill:#fff;flex:none}
