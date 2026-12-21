@@ -45,6 +45,34 @@
     <h3>Location</h3>
     <p>5385 Calkins Road, Flint, Michigan 48532</p>
   </div>
+
+  <div class="signup">
+    <p class="eyebrow">Stay in the loop</p>
+    <h2 style="margin-top:0">Sign Up for Updates</h2>
+    <p>Get candle lighting times, holiday celebrations, and community news by email and text.</p>
+    <form id="signupForm">
+      <label for="su-name">Full name</label>
+      <input id="su-name" name="name" type="text" autocomplete="name" required>
+      <label for="su-email">Email</label>
+      <input id="su-email" name="email" type="email" autocomplete="email" required>
+      <label for="su-phone">Phone (for text updates)</label>
+      <input id="su-phone" name="phone" type="tel" autocomplete="tel" placeholder="(810) 555-0123">
+      <button class="btn green" type="submit">Sign Me Up</button>
+      <p class="note" id="signupNote">We respect your privacy. Unsubscribe anytime.</p>
+    </form>
+  </div>
+  <script>
+  document.getElementById('signupForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name=document.getElementById('su-name').value.trim();
+    var email=document.getElementById('su-email').value.trim();
+    var phone=document.getElementById('su-phone').value.trim();
+    var subject=encodeURIComponent('Sign up for updates: '+name);
+    var body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nPhone: '+phone+'\n\nPlease add me to the Chabad of Eastern Michigan updates list.');
+    window.location.href='mailto:RabbiAndShainie@emchabad.org?subject='+subject+'&body='+body;
+    document.getElementById('signupNote').textContent='Thank you! Your email app should open with your details ready to send.';
+  });
+  </script>
   <iframe class="map" title="Map to Chabad of Eastern Michigan" loading="lazy"
     src="https://www.google.com/maps?q=5385+Calkins+Road,+Flint,+MI+48532&output=embed"></iframe>
 </main>
