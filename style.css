@@ -4,11 +4,11 @@
   --green:#155e63; --green-dark:#0d2f33; --gold:#b87347; --gold-rule:#c98a5e;
   --hairline:#e8e0d0; --burgundy:#6b2230;
   --serif:"Playfair Display",Georgia,"Times New Roman",serif;
-  --sans:"Open Sans","Helvetica Neue",Arial,sans-serif;
+  --sans:"EB Garamond",Georgia,serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:var(--sans);color:var(--body);background:var(--white);line-height:1.65;font-size:17px}
+body{margin:0;font-family:var(--sans);color:var(--body);background:var(--white);line-height:1.65;font-size:19px}
 a{color:var(--green);text-decoration:none}
 a:hover{color:var(--green-dark)}
 img{max-width:100%;display:block}
@@ -131,3 +131,7 @@ body.navy a{color:#e6bd97}
 .pay-venmo{background:#008cff}
 .pay-paypal{background:#003087}
 .pay-zelle{background:#6d1ed4}
+
+.brand img{height:56px;width:auto;display:block}
+footer.site .brand img{height:52px}
+@media(max-width:640px){.brand img{height:44px}}
