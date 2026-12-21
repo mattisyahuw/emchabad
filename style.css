@@ -33,7 +33,7 @@ nav.main a:hover,nav.main a.active{color:var(--green)}
 }
 
 /* Hero: dark green gradient, left aligned */
-.hero{background:linear-gradient(100deg,var(--green-dark) 30%,#10454a 75%,var(--green));color:#fff;padding:6.5rem 1.5rem 5.5rem}
+.hero{background-image:linear-gradient(100deg,rgba(13,47,51,.88),rgba(13,47,51,.55)),url('images/wings-mixed.svg');background-size:cover;background-position:center;color:#fff;padding:6.5rem 1.5rem 5.5rem}
 .hero-inner{max-width:1320px;margin:0 auto}
 .hero .kicker{font-family:var(--serif);font-style:italic;color:#e0b48c;font-size:1.25rem;margin:0 0 .8rem}
 .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.6rem,6vw,4.4rem);margin:0 0 1rem;line-height:1.12;max-width:14ch}
