@@ -247,3 +247,11 @@ img[src*="partner-37"]{object-fit:contain;max-height:none;background:#fff}
 .letter-foot{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid rgba(184,115,71,.45);margin-top:2rem;padding-top:.9rem;font-size:.86rem;color:#155E63}
 .letter-foot .tag{font-family:var(--serif);font-style:italic;color:#B87347;font-size:.98rem}
 @media(max-width:640px){.letter-doc{padding:1.8rem 1.4rem 1.6rem}.letter-head{flex-direction:column;align-items:flex-start}.letter-head-contact{text-align:left}}
+
+/* Letter doc matches letterhead */
+.letter-doc{background:#fff;border:1px solid #e6e0d2;border-radius:2px;box-shadow:0 18px 44px rgba(13,47,51,.18),0 2px 8px rgba(13,47,51,.10);padding:2.4rem 2.8rem 0;overflow:hidden}
+.letter-doc:before{display:none}
+.letter-doc p{color:#223}
+.letter-foot{background:#0D2F33 url('images/wings-mixed.svg') center/cover;color:#F7F2E7;margin:2.2rem -2.8rem 0;padding:16px 2.8rem 18px;border-top:none;align-items:center}
+.letter-foot .tag{color:#E0B48C;font-size:1.02rem}
+@media(max-width:640px){.letter-doc{padding:1.8rem 1.4rem 0}.letter-foot{margin-left:-1.4rem;margin-right:-1.4rem;padding-left:1.4rem;padding-right:1.4rem;flex-direction:column;align-items:flex-start;gap:.3rem}}
