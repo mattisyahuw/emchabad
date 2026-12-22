@@ -69,8 +69,9 @@
 (function(){
   var track=document.getElementById('programCarousel');
   var dots=document.getElementById('programDots');
-  var cards=track.children.length;
-  for(var i=0;i<cards;i++){var d=document.createElement('button');d.setAttribute('aria-label','Go to program '+(i+1));d.onclick=(function(n){return function(){carGo(n)}})(i);dots.appendChild(d);}
+  function positions(){var vis=Math.max(1,Math.floor(track.clientWidth/(track.children[0].offsetWidth+29)));return Math.max(1,track.children.length-vis+1);}
+  function buildDots(){dots.innerHTML='';var p=positions();for(var i=0;i<p;i++){var d=document.createElement('button');d.setAttribute('aria-label','Go to program '+(i+1));d.onclick=(function(n){return function(){carGo(n)}})(i);dots.appendChild(d);}}
+  buildDots();window.addEventListener('resize',function(){buildDots();sync();});
   function cardW(){return track.children[0].offsetWidth+29;}
   window.carMove=function(dir){track.scrollBy({left:dir*cardW(),behavior:'smooth'});};
   window.carGo=function(n){track.scrollTo({left:n*cardW(),behavior:'smooth'});};
