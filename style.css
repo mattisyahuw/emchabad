@@ -393,3 +393,7 @@ footer.site a:hover{color:var(--gold)}
   .hero{padding:4rem 1.25rem 3.5rem}
   section.band{padding:3.8rem 1.25rem}
 }
+section.band.green .btn{background:var(--cream);border-color:var(--cream);color:var(--burgundy)}
+section.band.green .btn:hover{background:#fff;color:var(--green-dark)}
+.social-btn{vertical-align:middle;margin:.3rem .6rem .3rem 0}
+section.band .btn{vertical-align:middle}
