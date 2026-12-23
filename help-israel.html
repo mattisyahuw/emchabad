@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 <header class="site">
@@ -180,6 +180,23 @@
   document.getElementById('donateClose').addEventListener('click',close);
   modal.addEventListener('click',function(e){if(e.target===modal)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+</script>
+<script>
+/* Close the mobile menu on scroll, outside tap, Escape, or choosing a link */
+(function(){
+  var nav=document.querySelector('nav.main');
+  var btn=document.querySelector('.menu-btn');
+  if(!nav) return;
+  function close(){ nav.classList.remove('open'); }
+  window.addEventListener('scroll',function(){ if(nav.classList.contains('open')) close(); },{passive:true});
+  document.addEventListener('click',function(e){
+    if(!nav.classList.contains('open')) return;
+    if(nav.contains(e.target) || (btn && btn.contains(e.target))) return;
+    close();
+  });
+  nav.addEventListener('click',function(e){ if(e.target.closest('a')) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
 })();
 </script>
 </body>
