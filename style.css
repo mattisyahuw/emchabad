@@ -560,3 +560,10 @@ nav.main a:hover,nav.main a.active{background:rgba(74,59,47,.45);color:var(--gol
 /* Footer social gold squares */
 footer.site .social svg{background:var(--gold);fill:#fff;width:34px;height:34px;padding:7px;border-radius:6px}
 footer.site .social a:hover svg{background:var(--burgundy)}
+section.band.mission-band{background:var(--brown)}
+.carousel-track .card{overflow:visible}
+.hero .kicker{animation-delay:0s}
+.hero h1{animation-delay:.12s}
+.hero .tag{animation-delay:.25s}
+.hero .btn{animation-delay:.38s}
+.hero .btn.ghost{animation-delay:.48s}
